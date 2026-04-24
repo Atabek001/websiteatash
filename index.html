@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CyberShield — Кибербезопасность</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Rajdhani:wght@400;600;700&family=Exo+2:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- SCAN LINE OVERLAY -->
+<div class="scanlines"></div>
+<div class="noise"></div>
+
+<!-- HEADER -->
+<header id="header">
+  <div class="logo">
+    <span class="logo-bracket">[</span>
+    <span class="logo-text">CYBER<span class="accent">SHIELD</span></span>
+    <span class="logo-bracket">]</span>
+  </div>
+  <nav id="nav">
+    <a href="#threats" class="nav-link" data-section="threats">Угрозы</a>
+    <a href="#attacks" class="nav-link" data-section="attacks">Атаки</a>
+    <a href="#viruses" class="nav-link" data-section="viruses">Вирусы</a>
+    <a href="#protection" class="nav-link" data-section="protection">Защита</a>
+    <a href="#checklist" class="nav-link" data-section="checklist">Чеклист</a>
+  </nav>
+  <div class="header-status">
+    <span class="status-dot"></span>
+    <span id="threat-level-label">УРОВЕНЬ УГРОЗЫ: </span>
+    <span id="threat-level" class="level-low">НИЗКИЙ</span>
+  </div>
+</header>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <div class="glitch-wrapper">
+      <h1 class="glitch" data-text="КИБЕРБЕЗОПАСНОСТЬ">КИБЕРБЕЗОПАСНОСТЬ</h1>
+    </div>
+    <p class="hero-sub">Полное руководство по угрозам, атакам и защите ваших систем</p>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-num" data-count="2200">0</span><span class="stat-label">Атак / день</span></div>
+      <div class="stat"><span class="stat-num" data-count="95">0</span><span class="stat-label">% — человеческий фактор</span></div>
+      <div class="stat"><span class="stat-num" data-count="4">0</span><span class="stat-label">млн $ средний ущерб</span></div>
+    </div>
+    <a href="#threats" class="cta-btn">ИЗУЧИТЬ УГРОЗЫ <span>→</span></a>
+  </div>
+  <div class="terminal-window">
+    <div class="terminal-bar">
+      <span class="t-dot red"></span><span class="t-dot yellow"></span><span class="t-dot green"></span>
+      <span class="t-title">threat_monitor.sh</span>
+    </div>
+    <div class="terminal-body" id="terminal-output"></div>
+  </div>
+</section>
+
+<!-- THREATS OVERVIEW -->
+<section id="threats" class="section">
+  <div class="section-header">
+    <span class="section-num">01</span>
+    <h2>Типы Киберугроз</h2>
+    <p>Классификация основных угроз информационной безопасности</p>
+  </div>
+  <div class="threat-grid" id="threat-cards"></div>
+</section>
+
+<!-- ATTACKS IN DEPTH -->
+<section id="attacks" class="section dark-section">
+  <div class="section-header">
+    <span class="section-num">02</span>
+    <h2>Атаки на Веб-сайты</h2>
+    <p>Подробный разбор каждой атаки: механизм, признаки, защита</p>
+  </div>
+  <div class="attacks-container" id="attacks-container"></div>
+</section>
+
+<!-- VIRUSES & MALWARE -->
+<section id="viruses" class="section">
+  <div class="section-header">
+    <span class="section-num">03</span>
+    <h2>Вирусы и Вредоносное ПО</h2>
+    <p>Виды вирусов, как они работают и как от них защититься</p>
+  </div>
+  <div class="virus-grid" id="virus-grid"></div>
+</section>
+
+<!-- PROTECTION -->
+<section id="protection" class="section dark-section">
+  <div class="section-header">
+    <span class="section-num">04</span>
+    <h2>Методы Защиты</h2>
+    <p>Технические и организационные меры безопасности</p>
+  </div>
+  <div class="protection-grid" id="protection-grid"></div>
+</section>
+
+<!-- CHECKLIST -->
+<section id="checklist" class="section">
+  <div class="section-header">
+    <span class="section-num">05</span>
+    <h2>Чеклист Безопасности</h2>
+    <p>Интерактивный список проверки вашей защиты</p>
+  </div>
+  <div class="checklist-wrapper">
+    <div class="checklist-progress-wrap">
+      <div class="checklist-score"><span id="check-score">0</span>/<span id="check-total">0</span></div>
+      <div class="progress-bar-bg"><div class="progress-bar-fill" id="progress-fill"></div></div>
+      <div class="progress-label" id="progress-label">Начните проверку</div>
+    </div>
+    <div class="checklist-items" id="checklist-items"></div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-content">
+    <div class="footer-logo">[CYBERSHIELD]</div>
+    <p class="footer-note">⚠ Материалы предназначены исключительно для образовательных целей и защиты информационных систем.</p>
+    <p class="footer-copy">© 2024 CyberShield Education</p>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

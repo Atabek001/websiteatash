@@ -1,0 +1,13 @@
+{
+  "name": "cybershield-education",
+  "version": "1.0.0",
+  "description": "Образовательный сайт по кибербезопасности",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["cybersecurity", "education", "security"],
+  "author": "CyberShield",
+  "license": "MIT"
+}
